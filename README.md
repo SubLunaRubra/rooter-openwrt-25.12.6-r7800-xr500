@@ -1,12 +1,15 @@
 # ROOter OpenWrt 25.12.6 — Netgear R7800 & XR500
 
-## English
+## English<img width="1938" height="1239" alt="2" src="https://github.com/user-attachments/assets/ddd531e1-6572-4cd2-9a94-c9c846896062" />
+<img width="1938" height="1239" alt="1" src="https://github.com/user-attachments/assets/e40776e1-f957-41d6-b6f3-c0b74d00a974" />
+
 
 - **Overview**: Personal build compiled with AI assistance for `ipq806x/generic` (Netgear Nighthawk X4S R7800 & XR500), as official ROOter auto-builds ended at OpenWrt 21. Tested daily on an XR500 paired with a Sierra Wireless EM7511 USB modem.
 
 - **Modem & carrier aggregation**: EM7511 runs in pure QMI mode (`AT!USBCOMP=1,1,10D`, `raw_ip=Y`) for lower latency than MBIM. With `AT!IMPREF="GENERIC"`, it aggregates B3 (20 MHz) and B7 (20 MHz) for 40 MHz 2CA bandwidth.
 
 - **AT & SMS port**: Communication port is preset to `0` (`modem.customize.comm='tty0'`, `/dev/ttyUSB0`), so QMI data and SMS work out of the box without entering `1199:9091` or installing `ext-sms`. If you switch to another USB modem (such as one needing Port `2`), change it back to `Default` or `2` under `Modem -> Custom Modem Ports`.
+
 
 - **Network stability**: Routing/NAT Offloading is disabled (`None`) because USB `qmi_wwan` (`raw-ip`) does not support hardware NAT offloading and enabling it results in obtaining an IP without internet access. Packet steering is set to `'2'` (`Enabled`, all CPUs) to balance network interrupts across both IPQ8065 cores.
 
