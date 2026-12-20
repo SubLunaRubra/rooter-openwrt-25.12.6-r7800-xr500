@@ -1,0 +1,1 @@
+# rooter-openwrt-25.12.6-r7800-xr500
