@@ -16,7 +16,7 @@
 
 - **Disclaimer**: Shared as a personal build by a non-developer. Verify all SHA256 hashes on the v25.12.6 release page before flashing, and flash at your own risk.
 
-## 中文（書面語）
+## 中文
 
 - **版本簡介**：以 AI 協助編譯的個人自用韌體，適用於 `ipq806x/generic`（Netgear Nighthawk X4S R7800 與 XR500），填補官方 ROOter 自動編譯停在 OpenWrt 21 後的空缺。實測於 XR500 搭配 Sierra Wireless EM7511 USB 數據機，日常連線穩定。
 
