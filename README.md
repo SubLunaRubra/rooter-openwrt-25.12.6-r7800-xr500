@@ -1,5 +1,8 @@
 # ROOter OpenWrt 25.12.6 — Netgear R7800 & XR500
 
+![1](1.png)
+
+![2](2.png)
 ## English
 
 
