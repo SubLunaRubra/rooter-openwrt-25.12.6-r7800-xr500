@@ -1,7 +1,6 @@
 # ROOter OpenWrt 25.12.6 — Netgear R7800 & XR500
 
-## English<img width="1938" height="1239" alt="2" src="https://github.com/user-attachments/assets/ddd531e1-6572-4cd2-9a94-c9c846896062" />
-<img width="1938" height="1239" alt="1" src="https://github.com/user-attachments/assets/e40776e1-f957-41d6-b6f3-c0b74d00a974" />
+## English
 
 
 - **Overview**: Personal build compiled with AI assistance for `ipq806x/generic` (Netgear Nighthawk X4S R7800 & XR500), as official ROOter auto-builds ended at OpenWrt 21. Tested daily on an XR500 paired with a Sierra Wireless EM7511 USB modem.
